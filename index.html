@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Player</title>
+    
+    <!-- DISCORD EMBED METADATA -->
+    <!-- This tells Discord what to show in the chat box -->
+    <meta property="og:title" content="Shrek 2 (2004)">
+    <meta property="og:description" content="Click to watch the stream">
+    <meta property="og:type" content="video.other">
+    
+    <!-- This tells Discord to try and show a player (Note: M3U8 often fails to play INSIDE Discord) -->
+    <meta property="og:video" content="https://edge2-waw-sprintcdn.r66nv9ed.com/hls2/01/06361/qj7f8hzn8ci6_h/index-v1-a1.m3u8?t=nCeLqqCbhLnhyIJq1Mk8UfUhN2B5VRZj8KmsGREeez0&s=1771885254&e=10800&f=34377313&srv=1070&asn=39603&sp=4000&p=0">
+    <meta property="og:video:type" content="application/x-mpegURL">
+    <meta property="og:video:width" content="1280">
+    <meta property="og:video:height" content="720">
+
+    <!-- VIDEO.JS STYLES -->
+    <link href="https://vjs.zencdn.net/7.20.3/video-js.css" rel="stylesheet" />
+    <style>
+        body { background-color: black; margin: 0; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .video-js { width: 100% !important; height: 100% !important; }
+    </style>
+</head>
+<body>
+
+    <!-- VIDEO.JS PLAYER -->
+    <video id="my-video" class="video-js vjs-default-skin vjs-big-play-centered" controls preload="auto">
+        <source src="https://srv317.fenbeaticalle.store/s4/0/fdd8d820.../index.m3u8" type="application/x-mpegURL">
+    </video>
+
+    <!-- VIDEO.JS SCRIPT -->
+    <script src="https://vjs.zencdn.net/7.20.3/video.min.js"></script>
+</body>
+</html>
